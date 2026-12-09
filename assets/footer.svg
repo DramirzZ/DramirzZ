@@ -1,45 +1,60 @@
-<svg width="900" height="84" viewBox="0 0 900 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="110" viewBox="0 0 900 110" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="84" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#09090B"/>
-      <stop offset="50%" stop-color="#110A0D"/>
-      <stop offset="100%" stop-color="#09090B"/>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="50%" stop-color="#14090D"/>
+      <stop offset="100%" stop-color="#070709"/>
     </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="scan" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F43F5E" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="1"/>
       <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="waveFill" x1="0" y1="60" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9F1239" stop-opacity="0.05"/>
+    </linearGradient>
     <clipPath id="fClip">
-      <rect width="900" height="84" rx="12"/>
+      <rect width="900" height="110" rx="14"/>
     </clipPath>
   </defs>
   <style>
     .quote {
-      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 13px;
-      fill: #D4D4D8;
-      letter-spacing: 0.6px;
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #F4F4F5;
+      letter-spacing: 0.7px;
     }
     .meta {
-      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, monospace;
       font-size: 11px;
-      fill: #71717A;
-      letter-spacing: 1.5px;
+      fill: #FDA4AF;
+      letter-spacing: 2px;
+      opacity: 0.85;
     }
     .scanner {
-      animation: slide 5s ease-in-out infinite;
+      animation: slide 4.2s ease-in-out infinite;
+    }
+    .wave-shift {
+      animation: waveMove 7s ease-in-out infinite alternate;
     }
     @keyframes slide {
-      0% { transform: translateX(-220px); }
-      100% { transform: translateX(920px); }
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(940px); }
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(-20px); }
+      100% { transform: translateX(20px); }
     }
   </style>
   <g clip-path="url(#fClip)">
-    <rect width="900" height="84" fill="url(#fBg)"/>
-    <rect x="0" y="0" width="220" height="1.8" fill="url(#scan)" class="scanner"/>
-    <text x="450" y="38" text-anchor="middle" class="quote">// build with precision. automate the rest.</text>
-    <text x="450" y="60" text-anchor="middle" class="meta">AMIR ZIBAEI  ·  DRAMIRZZ  ·  TEHRAN, IRAN</text>
-    <rect x="0.75" y="0.75" width="898.5" height="82.5" rx="11.5" stroke="#261318" stroke-width="1.2"/>
+    <rect width="900" height="110" fill="url(#fBg)"/>
+    <path d="M-40 82 Q 110 56, 260 82 T 560 82 T 860 82 T 960 82 L 960 115 L -40 115 Z" fill="url(#waveFill)" class="wave-shift"/>
+    <path d="M-40 90 Q 140 68, 300 90 T 620 90 T 940 90" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1.2" fill="none" class="wave-shift"/>
+    <rect x="0" y="0" width="260" height="2" fill="url(#scan)" class="scanner"/>
+    <text x="450" y="42" text-anchor="middle" class="quote">// build with precision. automate the rest.</text>
+    <text x="450" y="66" text-anchor="middle" class="meta">AMIR ZIBAEI  ·  @DRAMIRZZ  ·  IUST · TEHRAN</text>
+    <rect x="0.75" y="0.75" width="898.5" height="108.5" rx="13.5" stroke="#2F141B" stroke-width="1.5"/>
   </g>
 </svg>
