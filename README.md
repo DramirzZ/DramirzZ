@@ -105,7 +105,7 @@
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| [**`samad-shortcut`**](https://github.com/DramirzZ/samad-shortcut) | `Python` `httpx` `Telegram` | Async Python client & Telegram bot for IUST Samad meal reservation with 2-step confirmation |
+| [**`samad-shortcut`**](https://github.com/DramirzZ/samad-shortcut) | `Python` `httpx` `Telegram` | Async Python client & Telegram bot for Samad university meal reservation systems with 2-step confirmation |
 | **`Mast VPN Infrastructure`** | `Xray Core` `3X-UI` `Kotlin` | Custom routing rules, responsive 3X-UI subscription UI & Android VPN client customization |
 | **`IUST C++ & Quera Engine`** | `C++` `Python` `Quera` | Algorithmic problem suites & automated Python edge-case test-case pipelines |
 | **`Wildcard SSL Automation`** | `acme.sh` `Let's Encrypt` `Cron` | Automated Wildcard SSL/TLS issuance, renewal & zero-downtime Linux server integration |
