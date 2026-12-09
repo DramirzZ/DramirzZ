@@ -1,0 +1,24 @@
+<svg width="900" height="24" viewBox="0 0 900 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineLeft" x1="0" y1="12" x2="435" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="465" y1="12" x2="900" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .diamond {
+      animation: glow 3.2s ease-in-out infinite;
+    }
+    @keyframes glow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+  <line x1="40" y1="12" x2="436" y2="12" stroke="url(#lineLeft)" stroke-width="1"/>
+  <rect x="446.5" y="8.5" width="7" height="7" transform="rotate(45 450 12)" fill="#E11D48" class="diamond"/>
+  <line x1="464" y1="12" x2="860" y2="12" stroke="url(#lineRight)" stroke-width="1"/>
+</svg>

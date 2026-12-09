@@ -1,0 +1,148 @@
+<svg width="900" height="250" viewBox="0 0 900 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="55%" stop-color="#0E0A0C"/>
+      <stop offset="100%" stop-color="#14090D"/>
+    </linearGradient>
+
+    <radialGradient id="crimsonGlow" cx="82%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#9F1239" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E11D48" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#DC2626" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="560" y1="125" x2="860" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F43F5E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F43F5E" fill-opacity="0.11"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="250" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 40px;
+      letter-spacing: 3px;
+      fill: #FAFAFA;
+    }
+    .handle {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 500;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+      fill: #F43F5E;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 14.5px;
+      letter-spacing: 0.4px;
+      fill: #A1A1AA;
+    }
+    .pill-text {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1.4px;
+      fill: #D4D4D8;
+    }
+    .pulse-dot {
+      animation: pulse 2.6s ease-in-out infinite;
+      transform-origin: 64px 54px;
+    }
+    .glow-breath {
+      animation: breath 6s ease-in-out infinite;
+    }
+    .underline-slide {
+      stroke-dasharray: 120;
+      stroke-dashoffset: 120;
+      animation: drawLine 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .wave-flow {
+      stroke-dasharray: 160 240;
+      animation: flow 5.5s linear infinite;
+    }
+    .wave-flow-slow {
+      stroke-dasharray: 110 290;
+      animation: flow 8s linear infinite reverse;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.82); }
+    }
+    @keyframes breath {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes drawLine {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flow {
+      0% { stroke-dashoffset: 400; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base obsidian card -->
+    <rect width="900" height="250" fill="url(#bgGrad)"/>
+    <rect width="900" height="250" fill="url(#dotGrid)"/>
+    <rect width="900" height="250" fill="url(#crimsonGlow)" class="glow-breath"/>
+
+    <!-- Minimal top crimson hairline -->
+    <rect x="0" y="0" width="900" height="2" fill="url(#topAccent)"/>
+
+    <!-- Subtle right-side geometric signal waves -->
+    <g opacity="0.85">
+      <path d="M565 130 C610 85, 650 175, 695 130 C740 85, 780 175, 845 120"
+            stroke="#2A1218" stroke-width="1.2" fill="none"/>
+      <path d="M565 130 C610 85, 650 175, 695 130 C740 85, 780 175, 845 120"
+            stroke="url(#waveGrad)" stroke-width="2" stroke-linecap="round" fill="none" class="wave-flow"/>
+
+      <path d="M585 155 C635 120, 675 190, 725 148 C775 106, 810 168, 860 142"
+            stroke="#221015" stroke-width="1" fill="none"/>
+      <path d="M585 155 C635 120, 675 190, 725 148 C775 106, 810 168, 860 142"
+            stroke="#DC2626" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round" fill="none" class="wave-flow-slow"/>
+
+      <!-- Minimal geometric ring accent -->
+      <circle cx="770" cy="128" r="64" stroke="#E11D48" stroke-opacity="0.12" stroke-width="1"/>
+      <circle cx="770" cy="128" r="42" stroke="#E11D48" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="770" cy="128" r="3" fill="#F43F5E"/>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="48" y="40" width="286" height="28" rx="14" fill="#130C0E" stroke="#33151C" stroke-width="1"/>
+    <circle cx="64" cy="54" r="4" fill="#E11D48" class="pulse-dot"/>
+    <text x="78" y="58" class="pill-text">IUST · SYSTEMS &amp; NETWORK</text>
+
+    <!-- Main Identity -->
+    <text x="48" y="132" class="title">AMIR ZIBAEI</text>
+    <text x="48" y="158" class="handle">@DramirzZ</text>
+
+    <!-- Minimal animated crimson underline -->
+    <line x1="48" y1="174" x2="168" y2="174" stroke="#E11D48" stroke-width="2.5" stroke-linecap="round" class="underline-slide"/>
+
+    <!-- Subtitle -->
+    <text x="48" y="206" class="subtitle">Software Developer (C++ / Python)  ·  Linux &amp; Xray Infrastructure  ·  Automation</text>
+
+    <!-- Outer subtle border -->
+    <rect x="0.75" y="0.75" width="898.5" height="248.5" rx="13.5" stroke="#291419" stroke-width="1.5"/>
+  </g>
+</svg>
