@@ -3,13 +3,13 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F43F5E&center=true&vCenter=true&width=720&lines=C%2B%2B+%26+Python+Software+Developer+%C2%B7+Algorithmic+Problem+Solver;Network+Infrastructure+%26+Xray+Core+%2F+3X-UI+Architect;IUST+Engineering+%C2%B7+Systems+Automation+%26+Optimization;C%2B%2B+Teaching+Assistant+%26+Quera+Test-Case+Engineer" alt="Animated Role Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F43F5E&center=true&vCenter=true&width=720&lines=C%2B%2B+%26+Python+Software+Developer+%C2%B7+Algorithmic+Problem+Solver;Network+Infrastructure+%26+Xray+Core+%2F+3X-UI+Architect;IUST+Engineering+%C2%B7+Systems+Automation+%26+Optimization;Python+Automation%2C+Bots+%26+Modern+Web+Interfaces" alt="Animated Role Subtitle" />
 </div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=DramirzZ&label=PROFILE+VIEWS&color=E11D48&labelColor=0D0D10&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/IUST-ENGINEERING-E11D48?style=for-the-badge&labelColor=0D0D10" alt="IUST Engineering" />
-  <img src="https://img.shields.io/badge/ROLE-C%2B%2B_TA_%26_DEV-E11D48?style=for-the-badge&labelColor=0D0D10" alt="Role" />
+  <img src="https://img.shields.io/badge/ROLE-DEV_%26_ARCHITECT-E11D48?style=for-the-badge&labelColor=0D0D10" alt="Role" />
   <img src="https://img.shields.io/badge/STATUS-BUILDING-DC2626?style=for-the-badge&labelColor=0D0D10" alt="Status" />
 </div>
 
@@ -30,7 +30,7 @@
     <td width="50%" valign="top">
       <h4><code>01 //</code> Algorithms &amp; Software</h4>
       <p>
-        Developing clean, high-performance logic in <b>C++</b> and <b>Python</b>. Serving as a <b>C++ Teaching Assistant (TA)</b> at IUST, crafting story-driven algorithmic assignments and automated <b>Quera</b> edge-case test generators.
+        Developing clean, high-performance logic in <b>C++</b> and <b>Python</b>, building automated tools, bots, algorithmic solutions, and structured test-case pipelines.
       </p>
     </td>
     <td width="50%" valign="top">

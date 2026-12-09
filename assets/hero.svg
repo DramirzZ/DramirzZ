@@ -202,8 +202,8 @@
       <rect x="246" y="0" width="108" height="28" rx="7" fill="url(#chipBg)" stroke="#3B151F" stroke-width="1"/>
       <text x="300" y="18" text-anchor="middle" class="chip-text">LINUX / SSL</text>
 
-      <rect x="364" y="0" width="102" height="28" rx="7" fill="url(#chipBg)" stroke="#3B151F" stroke-width="1"/>
-      <text x="415" y="18" text-anchor="middle" class="chip-text">TA @ IUST</text>
+      <rect x="364" y="0" width="114" height="28" rx="7" fill="url(#chipBg)" stroke="#3B151F" stroke-width="1"/>
+      <text x="421" y="18" text-anchor="middle" class="chip-text">AUTOMATION</text>
     </g>
 
     <!-- Outer border -->
