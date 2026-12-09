@@ -105,12 +105,10 @@
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| [**`xray-link-json-web`**](https://github.com/DramirzZ/xray-link-json-web) | `JavaScript` `Xray` | Lightweight client-side Xray share-link to structured JSON configuration converter |
-| [**`Vercel-XHTTP`**](https://github.com/DramirzZ/Vercel-XHTTP) | `Vercel Edge` `Xray/V2Ray` | XHTTP relay architecture for Xray/V2Ray on Vercel Edge with complete setup guide |
+| [**`samad-shortcut`**](https://github.com/DramirzZ/samad-shortcut) | `Python` `httpx` `Telegram` | Async Python client & Telegram bot for IUST Samad meal reservation with 2-step confirmation |
 | **`Mast VPN Infrastructure`** | `Xray Core` `3X-UI` `Kotlin` | Custom routing rules, responsive 3X-UI subscription UI & Android VPN client customization |
-| **`IUST C++ & Quera Engine`** | `C++` `Python` `Quera` | Story-driven algorithmic coursework & automated Python edge-case test-case pipelines |
+| **`IUST C++ & Quera Engine`** | `C++` `Python` `Quera` | Algorithmic problem suites & automated Python edge-case test-case pipelines |
 | **`Wildcard SSL Automation`** | `acme.sh` `Let's Encrypt` `Cron` | Automated Wildcard SSL/TLS issuance, renewal & zero-downtime Linux server integration |
-| [**`personal-website`**](https://github.com/DramirzZ/personal-website) | `HTML5` `Tailwind` `GSAP` | Modern dark-mode interactive portfolio website with custom animations & terminal UI |
 | **`Khorasanian Saffron`** | `WordPress` `UI/UX` `Branding` | Full brand identity, luxury packaging concept & official WordPress web platform |
 
 <div align="center">
